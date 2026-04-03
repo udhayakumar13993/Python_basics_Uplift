@@ -1,0 +1,4 @@
+"ERROR":"Unable to open the database"
+"INFO":"FIle containing all the details of log"
+"INFO":"Easily updated"
+"WARNING":"NO Warnign"
