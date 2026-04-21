@@ -1,0 +1,4 @@
+Product ID,Name,Category,Price,Stock,Daily Sales
+PROD001,Laptop,Electronics,999.99,50,"5,3,7,4,6"
+PROD002,Mouse,Electronics,25.99,82,"10,8"
+PROD003,Chair,Furniture,149.99,17,3

@@ -1,0 +1,72 @@
+{
+    "S001": {
+        "name": "Alice",
+        "grades": [
+            85,
+            90,
+            78,
+            92
+        ],
+        "attendance": 0.9,
+        "projects": {
+            "proj1": 95,
+            "proj2": 88
+        }
+    },
+    "S002": {
+        "name": "Bob",
+        "grades": [
+            75,
+            80,
+            70,
+            85
+        ],
+        "attendance": 0.88,
+        "projects": {
+            "proj1": 82,
+            "proj2": 79
+        }
+    },
+    "S003": {
+        "name": "Charlie",
+        "grades": [
+            92,
+            95,
+            89,
+            94
+        ],
+        "attendance": 0.96,
+        "projects": {
+            "proj1": 97,
+            "proj2": 93
+        }
+    },
+    "S004": {
+        "name": "David",
+        "grades": [
+            55,
+            60,
+            58,
+            62
+        ],
+        "attendance": 0.7,
+        "projects": {
+            "proj1": 60,
+            "proj2": 55
+        }
+    },
+    "S005": {
+        "name": "Eva",
+        "grades": [
+            88,
+            91,
+            85,
+            90
+        ],
+        "attendance": 0.93,
+        "projects": {
+            "proj1": 90,
+            "proj2": 92
+        }
+    }
+}

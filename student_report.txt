@@ -1,0 +1,41 @@
+=== STUDENT GRADE REPORT ===
+
+Student: Alice (ID: S001)
+  Test Average: 86.25
+  Project Average: 91.50
+  Attendance: 90.0%
+  Final Score: 88.12
+  Letter Grade: B
+
+Student: Bob (ID: S002)
+  Test Average: 77.50
+  Project Average: 80.50
+  Attendance: 88.0%
+  Final Score: 79.83
+  Letter Grade: C
+
+Student: Charlie (ID: S003)
+  Test Average: 92.50
+  Project Average: 95.00
+  Attendance: 96.0%
+  Final Score: 93.65
+  Letter Grade: A
+
+Student: David (ID: S004)
+  Test Average: 58.75
+  Project Average: 57.50
+  Attendance: 70.0%
+  Final Score: 60.12
+  Letter Grade: D
+
+Student: Eva (ID: S005)
+  Test Average: 88.50
+  Project Average: 91.00
+  Attendance: 93.0%
+  Final Score: 89.80
+  Letter Grade: B
+
+Class Statistics:
+  Class Average: 82.31
+  Top 3: Charlie (93.65), Eva (89.80), Alice (88.12)
+  At Risk: None
